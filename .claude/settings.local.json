@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p ~/.claude/skills/tech-docs/references)",
+      "Read(//Users/juansev/.claude/skills/**)",
+      "Bash(cat)",
+      "Read(//tmp/**)",
+      "Bash(wc -l ~/.claude/skills/tech-docs/*.md ~/.claude/skills/tech-docs/references/*.md)"
+    ]
+  }
+}
